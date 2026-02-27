@@ -1,0 +1,241 @@
+[{
+        "id": 1,
+        "slug": "7-days-cultural-tour",
+        "title": "7 Days Cultural Tour",
+        "shortDescription": "Explore the rich cultural heritage of Bhutan with visits to monasteries, temples, and local villages.",
+        "longDescription": "This 7-day tour takes you through the heart of Bhutan, exploring its rich cultural heritage. Visit ancient monasteries, sacred temples, and traditional villages while experiencing the unique Bhutanese way of life.",
+        "duration": 7,
+        "price": 1899,
+        "mainImage": "/images/tours/cultural-tour.jpg",
+        "gallery": [
+            "/images/tours/cultural-tour-1.jpg",
+            "/images/tours/cultural-tour-2.jpg",
+            "/images/tours/cultural-tour-3.jpg"
+        ],
+        "itinerary": [{
+                "day": 1,
+                "title": "Arrival in Paro",
+                "description": "Arrive at Paro International Airport. Meet your guide and transfer to your hotel. Visit Ta Dzong Museum and Rinpung Dzong in the afternoon."
+            },
+            {
+                "day": 2,
+                "title": "Paro to Thimphu",
+                "description": "Drive to Thimphu, the capital city. Visit the National Memorial Chorten, Buddha Dordenma statue, and Takin Preserve."
+            },
+            {
+                "day": 3,
+                "title": "Thimphu Sightseeing",
+                "description": "Explore Thimphu's highlights: Folk Heritage Museum, Traditional Paper Factory, and the School of Arts and Crafts."
+            },
+            {
+                "day": 4,
+                "title": "Thimphu to Punakha",
+                "description": "Travel to Punakha via Dochula Pass. Visit Punakha Dzong and hike to Chimi Lhakhang."
+            },
+            {
+                "day": 5,
+                "title": "Punakha to Phobjikha Valley",
+                "description": "Drive to the glacial Phobjikha Valley. Visit Gangtey Monastery and enjoy nature walks in the valley."
+            },
+            {
+                "day": 6,
+                "title": "Phobjikha to Paro",
+                "description": "Return to Paro. Visit Kyichu Lhakhang, one of the oldest temples in Bhutan, and explore Paro town."
+            },
+            {
+                "day": 7,
+                "title": "Tiger's Nest Hike and Departure",
+                "description": "Hike to Taktsang Monastery (Tiger's Nest). Transfer to Paro Airport for departure."
+            }
+        ],
+        "highlights": [
+            "Visit the iconic Tiger's Nest Monastery",
+            "Explore historic dzongs (fortresses)",
+            "Experience traditional Bhutanese culture",
+            "Cross the stunning Dochula Pass",
+            "Visit the sacred Chimi Lhakhang temple"
+        ],
+        "included": [
+            "Accommodation (3-star hotels)",
+            "All meals (breakfast, lunch, dinner)",
+            "Licensed Bhutanese guide",
+            "Private transportation",
+            "Entrance fees",
+            "Bhutan visa fee and permit"
+        ],
+        "notIncluded": [
+            "International airfare",
+            "Travel insurance",
+            "Personal expenses",
+            "Tips for guide and driver"
+        ],
+        "category": "cultural"
+    },
+    {
+        "id": 2,
+        "slug": "himalayan-trekking",
+        "title": "Himalayan Trekking Adventure",
+        "shortDescription": "Trek through breathtaking landscapes in the Bhutanese Himalayas, experiencing pristine nature and remote villages.",
+        "longDescription": "Embark on an unforgettable trekking adventure through the majestic Bhutanese Himalayas. This trek takes you through pristine forests, high mountain passes, and remote villages, offering stunning views of snow-capped peaks and an authentic glimpse into rural Bhutanese life.",
+        "duration": 10,
+        "price": 2499,
+        "mainImage": "/images/tours/himalayan-trek.jpg",
+        "gallery": [
+            "/images/tours/himalayan-trek-1.jpg",
+            "/images/tours/himalayan-trek-2.jpg",
+            "/images/tours/himalayan-trek-3.jpg"
+        ],
+        "itinerary": [{
+                "day": 1,
+                "title": "Arrival in Paro",
+                "description": "Arrive at Paro International Airport. Meet your guide and transfer to your hotel. Briefing about the trek and preparation."
+            },
+            {
+                "day": 2,
+                "title": "Acclimatization Day",
+                "description": "Visit Ta Dzong Museum and Rinpung Dzong. Short hike to acclimatize and prepare for the trek."
+            },
+            {
+                "day": 3,
+                "title": "Paro to Jangothang (Trek Day 1)",
+                "description": "Drive to Drukgyel Dzong and start the trek to Jangothang, passing through pine forests and traditional villages."
+            },
+            {
+                "day": 4,
+                "title": "Jangothang to Lingshi (Trek Day 2)",
+                "description": "Trek over Nyile La pass (4,890m) with views of Mt. Jomolhari, descending to Lingshi village."
+            },
+            {
+                "day": 5,
+                "title": "Lingshi to Chebisa (Trek Day 3)",
+                "description": "Trek through remote valleys to the beautiful village of Chebisa. Visit local homes and learn about rural life."
+            },
+            {
+                "day": 6,
+                "title": "Chebisa to Shomuthang (Trek Day 4)",
+                "description": "Cross Gombu La pass (4,450m) with views of snow-capped peaks. Descend to Shomuthang campsite."
+            },
+            {
+                "day": 7,
+                "title": "Shomuthang to Robluthang (Trek Day 5)",
+                "description": "Trek over Jhare La pass (4,780m) with stunning mountain views. Camp at Robluthang."
+            },
+            {
+                "day": 8,
+                "title": "Robluthang to Limithang (Trek Day 6)",
+                "description": "Cross the challenging Sinche La pass (5,005m), the highest point of the trek. Descend to Limithang."
+            },
+            {
+                "day": 9,
+                "title": "Limithang to Laya (Trek Day 7)",
+                "description": "Trek to Laya village, known for its unique culture and traditions. Interact with local villagers."
+            },
+            {
+                "day": 10,
+                "title": "Laya to Paro and Departure",
+                "description": "Drive back to Paro. Transfer to Paro Airport for departure."
+            }
+        ],
+        "highlights": [
+            "Trek through pristine Himalayan landscapes",
+            "Cross high mountain passes with panoramic views",
+            "Visit remote villages and meet local people",
+            "Experience diverse ecosystems and wildlife",
+            "View sacred mountains including Mt. Jomolhari"
+        ],
+        "included": [
+            "All camping equipment",
+            "Experienced trekking guide and support staff",
+            "All meals during the trek",
+            "Accommodation (hotels in cities, camping during trek)",
+            "Transportation as per itinerary",
+            "Bhutan visa fee and permit"
+        ],
+        "notIncluded": [
+            "International airfare",
+            "Travel insurance",
+            "Personal trekking gear",
+            "Tips for guide and staff"
+        ],
+        "category": "trekking"
+    },
+    {
+        "id": 3,
+        "slug": "bhutan-festival-experience",
+        "title": "Bhutan Festival Experience",
+        "shortDescription": "Witness the vibrant and colorful religious festivals (Tshechus) of Bhutan, featuring masked dances and cultural performances.",
+        "longDescription": "Experience the cultural richness of Bhutan through its colorful and vibrant religious festivals known as Tshechus. This tour is timed to coincide with one of Bhutan's major festivals, allowing you to witness masked dances, traditional music, and local celebrations while also exploring the country's major cultural sites.",
+        "duration": 8,
+        "price": 2199,
+        "mainImage": "/images/tours/festival.jpg",
+        "gallery": [
+            "/images/tours/festival-1.jpg",
+            "/images/tours/festival-2.jpg",
+            "/images/tours/festival-3.jpg"
+        ],
+        "itinerary": [{
+                "day": 1,
+                "title": "Arrival in Paro",
+                "description": "Arrive at Paro International Airport. Meet your guide and transfer to your hotel. Orientation about the festival and tour."
+            },
+            {
+                "day": 2,
+                "title": "Paro to Thimphu",
+                "description": "Drive to Thimphu. Visit the National Memorial Chorten, Buddha Dordenma statue, and the Folk Heritage Museum."
+            },
+            {
+                "day": 3,
+                "title": "Thimphu Tshechu (Day 1)",
+                "description": "Attend the first day of the Thimphu Tshechu festival at Tashichho Dzong. Witness masked dances and cultural performances."
+            },
+            {
+                "day": 4,
+                "title": "Thimphu Tshechu (Day 2)",
+                "description": "Second day of festival attendance. Experience the unfurling of the Thangka (religious scroll). Explore local crafts markets."
+            },
+            {
+                "day": 5,
+                "title": "Thimphu to Punakha",
+                "description": "Travel to Punakha via Dochula Pass. Visit Punakha Dzong, one of Bhutan's most beautiful fortresses."
+            },
+            {
+                "day": 6,
+                "title": "Punakha to Paro",
+                "description": "Return to Paro. Visit Kyichu Lhakhang and Drukgyel Dzong. Traditional dinner with a local family."
+            },
+            {
+                "day": 7,
+                "title": "Tiger's Nest Hike",
+                "description": "Hike to the iconic Taktsang Monastery (Tiger's Nest). Evening at leisure in Paro."
+            },
+            {
+                "day": 8,
+                "title": "Departure",
+                "description": "Transfer to Paro Airport for departure."
+            }
+        ],
+        "highlights": [
+            "Attend an authentic Bhutanese religious festival",
+            "Witness colorful masked dances and cultural performances",
+            "Visit major cultural sites and monasteries",
+            "Hike to the iconic Tiger's Nest Monastery",
+            "Experience local customs and traditions"
+        ],
+        "included": [
+            "Accommodation (3-star hotels)",
+            "All meals (breakfast, lunch, dinner)",
+            "Licensed Bhutanese guide",
+            "Private transportation",
+            "Festival entrance fees",
+            "Bhutan visa fee and permit"
+        ],
+        "notIncluded": [
+            "International airfare",
+            "Travel insurance",
+            "Personal expenses",
+            "Photography fees at festivals (if applicable)",
+            "Tips for guide and driver"
+        ],
+        "category": "festival"
+    }
+]

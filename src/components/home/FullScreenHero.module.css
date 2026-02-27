@@ -1,0 +1,111 @@
+/* src/components/home/FullScreenHero.module.css */
+
+.heroStickyContainer {
+    position: sticky;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    /* Hides parts of the track that are off-screen */
+    background-color: #000;
+}
+
+.columnsTrack {
+    display: flex;
+    height: 100%;
+    /* Track takes full height of the sticky container */
+    /* Width will be the sum of its column children's widths */
+    /* min-width can be set if needed, but flex items define it */
+    will-change: transform;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* Each column takes full height of the track */
+    width: 411px;
+    /* Fixed width for each column */
+    flex-shrink: 0;
+    /* Prevent columns from shrinking */
+    border-right: 1px solid #1a1a1a;
+    /* Subtle dark separator */
+    box-sizing: border-box;
+}
+
+.column:last-child {
+    border-right: none;
+}
+
+.imageCell {
+    /* flex: 1; Remove this to use fixed height */
+    height: 547px;
+    /* Fixed height for each image cell */
+    position: relative;
+    overflow: hidden;
+    /* Hides parts of the imageWrapper that move outside */
+    border-bottom: 1px solid #1a1a1a;
+    /* Subtle dark separator */
+    box-sizing: border-box;
+    background-color: #080808;
+    /* Dark background for letter/pillarboxing if any */
+}
+
+.column .imageCell:last-child {
+    border-bottom: none;
+}
+
+.imageWrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 130%;
+    /* Taller wrapper for parallax (130% of 547px) */
+}
+
+.heroImage {
+    position: absolute;
+    top: 0;
+    /* GSAP controls yPercent */
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Fills the taller imageWrapper */
+    object-fit: contain;
+    /* CRITICAL: Shows 100% of image, no cropping */
+    /* Background of .imageCell will show if aspect ratios don't match */
+    object-position: center center;
+    will-change: transform;
+}
+
+.textOverlayCell {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    padding: 15px;
+    text-align: center;
+    width: 90%;
+    max-width: 380px;
+    /* Slightly adjusted for 411px cell width */
+    color: white;
+    will-change: transform;
+}
+
+.textOverlayCell h1 {
+    font-family: 'Jura', sans-serif;
+    font-size: clamp(1.4rem, 2.8vw, 2.5rem);
+    /* Adjusted for potentially smaller cell display */
+    line-height: 1.1;
+    margin: 0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.navWrapper {
+    position: absolute;
+    top: clamp(15px, 3vh, 25px);
+    right: clamp(15px, 3vw, 25px);
+    z-index: 100;
+}
